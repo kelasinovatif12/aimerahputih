@@ -1,0 +1,317 @@
+/* Import Plus Jakarta Sans */
+@import '@fontsource/plus-jakarta-sans/400.css';
+@import '@fontsource/plus-jakarta-sans/500.css';
+@import '@fontsource/plus-jakarta-sans/600.css';
+@import '@fontsource/plus-jakarta-sans/700.css';
+@import '@fontsource/plus-jakarta-sans/800.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* System Fonts Fallback */
+    --font-fallback: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 
+                     Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    
+    /* Typography */
+    --font-jakarta: 'Plus Jakarta Sans', var(--font-fallback);
+    --font-weight-regular: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --font-weight-extrabold: 800;
+
+    /* Brand Colors - Merah Indonesia (#FF0027) */
+    --color-brand: 351 100% 50%;
+    --color-brand-foreground: 0 0% 100%;
+    --color-brand-50: 351 100% 95%;
+    --color-brand-100: 351 100% 90%;
+    --color-brand-200: 351 100% 80%;
+    --color-brand-300: 351 100% 70%;
+    --color-brand-400: 351 100% 60%;
+    --color-brand-500: 351 100% 50%;
+    --color-brand-600: 351 100% 40%;
+    --color-brand-700: 351 100% 30%;
+    --color-brand-800: 351 100% 20%;
+    --color-brand-900: 351 100% 10%;
+
+    /* Surface Colors - Putih (#FFFFFF) */
+    --color-surface: 0 0% 100%;
+    --color-surface-foreground: 351 100% 50%;
+    --color-surface-muted: 0 0% 96%;
+    --color-surface-muted-foreground: 0 0% 45%;
+    --color-surface-inverted: 351 100% 50%;
+    --color-surface-inverted-foreground: 0 0% 100%;
+
+    /* Interactive Colors - Biru (#0C6CE3) */
+    --color-interactive: 213 91% 47%;
+    --color-interactive-foreground: 0 0% 100%;
+    --color-interactive-hover: 213 91% 40%;
+    --color-interactive-active: 213 91% 35%;
+    --color-interactive-disabled: 213 91% 80%;
+
+    /* Accent Colors - Disesuaikan dengan Brand Color */
+    --color-accent-primary: 351 100% 50%;
+    --color-accent-primary-foreground: 0 0% 100%;
+    --color-accent-primary-hover: 351 100% 45%;
+    --color-accent-primary-active: 351 100% 40%;
+    
+    --color-accent-secondary: 213 91% 47%;
+    --color-accent-secondary-foreground: 0 0% 100%;
+    --color-accent-secondary-hover: 213 91% 40%;
+    --color-accent-secondary-active: 213 91% 35%;
+
+    /* Feedback Colors - Ditingkatkan kontrasnya */
+    --color-feedback-success: 142 76% 36%;
+    --color-feedback-success-foreground: 0 0% 100%;
+    --color-feedback-warning: 38 95% 47%;
+    --color-feedback-warning-foreground: 0 0% 100%;
+    --color-feedback-error: 351 100% 50%;
+    --color-feedback-error-foreground: 0 0% 100%;
+    --color-feedback-info: 213 91% 47%;
+    --color-feedback-info-foreground: 0 0% 100%;
+
+    /* Component-Specific Colors */
+    --button-primary-bg: var(--color-brand);
+    --button-primary-text: var(--color-brand-foreground);
+    --button-primary-hover: var(--color-brand-600);
+    --button-primary-active: var(--color-brand-700);
+    --button-primary-disabled: var(--color-brand-200);
+
+    --button-secondary-bg: var(--color-surface);
+    --button-secondary-text: var(--color-brand);
+    --button-secondary-hover: var(--color-surface-muted);
+    --button-secondary-active: var(--color-brand-50);
+    --button-secondary-disabled: var(--color-surface-muted);
+
+    /* UI Colors */
+    --color-border: 351 100% 90%;
+    --color-ring: var(--color-brand);
+
+    /* Chart Colors - Disesuaikan dengan tema Indonesia */
+    --chart-1: 351 100% 50%; /* Merah */
+    --chart-2: 0 0% 100%;    /* Putih */
+    --chart-3: 213 91% 47%;  /* Biru */
+    --chart-4: 45 93% 47%;   /* Emas */
+    --chart-5: 142 76% 36%; /* Hijau */
+
+    --radius: 0.5rem;
+
+    /* Sidebar specific colors - can keep or adjust if sidebar is not central to landing page */
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  /* Base Typography */
+  html {
+    font-family: var(--font-jakarta);
+    font-feature-settings: "ss01" on, "ss02" on, "ss03" on;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Motion Preferences */
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  body {
+    @apply bg-surface text-surface-foreground antialiased;
+    font-family: var(--font-jakarta);
+  }
+
+  .dark {
+    /* Dark theme - Implementasi yang lebih lengkap */
+    --color-surface: 223 39% 11%;
+    --color-surface-foreground: 0 0% 98%;
+    --color-surface-muted: 223 30% 20%;
+    --color-surface-muted-foreground: 0 0% 70%;
+    --color-surface-inverted: 0 0% 100%;
+    --color-surface-inverted-foreground: 223 39% 11%;
+
+    /* Brand Colors dalam Dark Mode */
+    --color-brand: 351 90% 60%;
+    --color-brand-foreground: 0 0% 100%;
+    --color-brand-50: 351 90% 97%;
+    --color-brand-100: 351 90% 90%;
+    --color-brand-200: 351 90% 80%;
+    --color-brand-300: 351 90% 70%;
+    --color-brand-400: 351 90% 65%;
+    --color-brand-500: 351 90% 60%;
+    --color-brand-600: 351 90% 55%;
+    --color-brand-700: 351 90% 45%;
+    --color-brand-800: 351 90% 35%;
+    --color-brand-900: 351 90% 25%;
+
+    /* Accent Colors dalam Dark Mode */
+    --color-accent-primary: 351 90% 60%;
+    --color-accent-primary-foreground: 0 0% 100%;
+    --color-accent-primary-hover: 351 90% 55%;
+    --color-accent-primary-active: 351 90% 50%;
+
+    --color-accent-secondary: 213 85% 60%;
+    --color-accent-secondary-foreground: 0 0% 100%;
+    --color-accent-secondary-hover: 213 85% 55%;
+    --color-accent-secondary-active: 213 85% 50%;
+
+    /* Feedback Colors dalam Dark Mode */
+    --color-feedback-success: 142 70% 45%;
+    --color-feedback-warning: 38 90% 55%;
+    --color-feedback-error: 351 90% 60%;
+    --color-feedback-info: 213 85% 60%;
+
+    /* UI Colors dalam Dark Mode */
+    --color-border: 223 30% 25%;
+    --color-ring: 351 90% 60%;
+
+    /* Chart Colors dalam Dark Mode */
+    --chart-1: 351 90% 60%; /* Merah */
+    --chart-2: 0 0% 90%;    /* Putih */
+    --chart-3: 213 85% 60%; /* Biru */
+    --chart-4: 45 85% 55%;  /* Emas */
+    --chart-5: 142 70% 45%; /* Hijau */
+  }
+}
+
+@layer components {
+  /* Text Styles */
+  .text-heading-1 {
+    @apply text-fluid-4xl font-extrabold tracking-tight leading-tight;
+  }
+  
+  .text-heading-2 {
+    @apply text-fluid-3xl font-bold tracking-tight leading-tight;
+  }
+  
+  .text-heading-3 {
+    @apply text-fluid-2xl font-bold tracking-tight leading-snug;
+  }
+  
+  .text-heading-4 {
+    @apply text-fluid-xl font-semibold tracking-normal leading-snug;
+  }
+  
+  .text-body-large {
+    @apply text-fluid-lg font-normal tracking-normal leading-relaxed;
+  }
+  
+  .text-body {
+    @apply text-fluid-base font-normal tracking-normal leading-normal;
+  }
+  
+  .text-body-small {
+    @apply text-fluid-sm font-normal tracking-normal leading-normal;
+  }
+  
+  .text-caption {
+    @apply text-xs font-medium tracking-wide leading-tight;
+  }
+
+  /* Long-form Content Styles */
+  .prose {
+    @apply max-w-prose mx-auto text-surface-foreground;
+    
+    h1 { @apply text-heading-1 mb-8; }
+    h2 { @apply text-heading-2 mb-6; }
+    h3 { @apply text-heading-3 mb-4; }
+    h4 { @apply text-heading-4 mb-4; }
+    
+    p { @apply text-body mb-6; }
+    
+    ul, ol {
+      @apply mb-6 pl-6;
+      li { @apply mb-2; }
+    }
+    
+    blockquote {
+      @apply pl-4 border-l-4 border-surface-muted italic my-6;
+    }
+    
+    pre {
+      @apply p-4 rounded-lg bg-surface-muted overflow-x-auto my-6;
+    }
+    
+    code {
+      @apply px-1.5 py-0.5 rounded bg-surface-muted text-sm;
+    }
+    
+    img {
+      @apply rounded-lg my-6;
+    }
+    
+    a {
+      @apply text-interactive hover:text-interactive-hover 
+             underline decoration-2 underline-offset-2
+             transition-colors duration-200;
+    }
+    
+    hr {
+      @apply my-8 border-surface-muted;
+    }
+  }
+
+  /* Section Styles */
+  section {
+    @apply py-12 md:py-20 lg:py-28;
+  }
+
+  .container {
+    @apply px-4 md:px-6;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Additional Typography Utilities */
+  .font-jakarta {
+    font-family: var(--font-jakarta);
+  }
+
+  .text-pretty {
+    text-wrap: pretty;
+  }
+
+  .text-ellipsis-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .text-ellipsis-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  /* Typography Utilities */
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r;
+  }
+
+  .text-shadow {
+    text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+
+  .text-shadow-lg {
+    text-shadow: 0 4px 8px rgba(0,0,0,0.12);
+  }
+}

@@ -1,0 +1,107 @@
+Collor Pallete Website Landing Page Sebelum Di Perbarui :
+
+1. Warna Utama (Primary):
+   - Primary: #FF3333 (Merah)
+   - Primary Foreground: #FFFFFF (Putih)
+   Penggunaan Tailwind:
+   - bg-primary, text-primary
+   - bg-primary-foreground, text-primary-foreground
+
+2. Warna Sekunder (Secondary):
+   - Secondary: Darker Navy (223 39% 25%)
+   - Secondary Foreground: Off-white (0 0% 98%)
+   Penggunaan Tailwind:
+   - bg-secondary, text-secondary
+   - bg-secondary-foreground, text-secondary-foreground
+
+3. Warna Aksen (Accent):
+   - Accent: #FF9933 (Orange)
+   - Accent Foreground: Dark Navy/Black (223 39% 10%)
+   Penggunaan Tailwind:
+   - bg-accent, text-accent
+   - bg-accent-foreground, text-accent-foreground
+
+4. Warna Latar (Background):
+   - Background: #F2F0F0 (Light grayish red - 0 17% 95%)
+   - Foreground: #1E2A45 (Deep Navy - 223 39% 19%)
+   Penggunaan Tailwind:
+   - bg-background, text-background
+   - bg-foreground, text-foreground
+
+5. Warna Kartu (Card):
+   - Card: #FFFFFF (Pristine White)
+   - Card Foreground: #1E2A45 (Deep Navy)
+   Penggunaan Tailwind:
+   - bg-card, text-card
+   - bg-card-foreground, text-card-foreground
+
+6. Warna Muted:
+   - Muted: Neutral Grey (220 15% 90%)
+   - Muted Foreground: Darker Grey Text (223 30% 40%)
+   Penggunaan Tailwind:
+   - bg-muted, text-muted
+   - bg-muted-foreground, text-muted-foreground
+
+7. Warna Lainnya:
+   - Border: Light Grey Border (220 13% 85%)
+   - Input: White (0 0% 100%)
+   - Ring: Primary Red (#FF3333)
+   - Destructive: 0 84.2% 60.2%
+   - Destructive Foreground: 0 0% 98%
+   Penggunaan Tailwind:
+   - border-border
+   - bg-input, text-input
+   - ring-ring
+   - bg-destructive, text-destructive
+   - bg-destructive-foreground, text-destructive-foreground
+
+8. Warna Chart:
+   - Chart 1: 12 76% 61%
+   - Chart 2: 173 58% 39%
+   - Chart 3: 197 37% 24%
+   - Chart 4: 43 74% 66%
+   - Chart 5: 27 87% 67%
+   Penggunaan Tailwind:
+   - bg-chart-1, text-chart-1
+   - bg-chart-2, text-chart-2
+   - bg-chart-3, text-chart-3
+   - bg-chart-4, text-chart-4
+   - bg-chart-5, text-chart-5
+
+9. Warna Sidebar:
+   - Background: 240 5.9% 10%
+   - Foreground: 240 4.8% 95.9%
+   - Primary: 224.3 76.3% 48%
+   - Primary Foreground: 0 0% 100%
+   - Accent: 240 3.7% 15.9%
+   - Accent Foreground: 240 4.8% 95.9%
+   - Border: 240 3.7% 15.9%
+   - Ring: 217.2 91.2% 59.8%
+   Penggunaan Tailwind:
+   - bg-sidebar, text-sidebar
+   - bg-sidebar-foreground, text-sidebar-foreground
+   - bg-sidebar-primary, text-sidebar-primary
+   - bg-sidebar-primary-foreground, text-sidebar-primary-foreground
+   - bg-sidebar-accent, text-sidebar-accent
+   - bg-sidebar-accent-foreground, text-sidebar-accent-foreground
+   - border-sidebar-border
+   - ring-sidebar-ring
+
+CATATAN PENGGUNAAN OPACITY:
+- Semua warna dapat menggunakan modifier opacity
+- Format: {property}-{color}/{opacity}
+- Contoh: bg-primary/90, text-accent/80, border-border/50
+
+CATATAN GRADIENT:
+- Format: from-{color} via-{color} to-{color}
+- Contoh: bg-gradient-to-r from-primary to-accent
+- Opacity juga bisa digunakan dalam gradient
+
+CATATAN HOVER/FOCUS:
+- Format: hover:{property}-{color}
+- Contoh: hover:bg-primary, focus:ring-ring
+
+CATATAN RESPONSIVE:
+- Semua class dapat dikombinasikan dengan breakpoint
+- Format: {breakpoint}:{property}-{color}
+- Contoh: md:bg-primary, lg:text-accent

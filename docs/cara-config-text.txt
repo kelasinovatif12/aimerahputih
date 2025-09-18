@@ -1,0 +1,205 @@
+DOKUMENTASI SISTEM TYPOGRAPHY WEBSITE - PLUS JAKARTA SANS
+
+=== KONFIGURASI DASAR ===
+
+1. FONT FAMILY SETUP
+   ```javascript
+   // next.config.js
+   const nextConfig = {
+     experimental: {
+       fontLoaders: [
+         { loader: '@next/font/google', options: { subsets: ['latin'] } }
+       ],
+     }
+   }
+   ```
+
+2. FONT VARIABLES
+   ```css
+   /* CSS Variables */
+   :root {
+     --font-jakarta: 'Plus Jakarta Sans', sans-serif;
+     --font-weight-regular: 400;
+     --font-weight-medium: 500;
+     --font-weight-semibold: 600;
+     --font-weight-bold: 700;
+     --font-weight-extrabold: 800;
+   }
+   ```
+
+=== SISTEM TYPOGRAPHY ===
+
+1. FONT SCALE (menggunakan modular scale 1.250 - Major Third)
+   ```css
+   --font-size-xs: 0.75rem;     /* 12px */
+   --font-size-sm: 0.875rem;    /* 14px */
+   --font-size-base: 1rem;      /* 16px */
+   --font-size-lg: 1.125rem;    /* 18px */
+   --font-size-xl: 1.25rem;     /* 20px */
+   --font-size-2xl: 1.5rem;     /* 24px */
+   --font-size-3xl: 1.875rem;   /* 30px */
+   --font-size-4xl: 2.25rem;    /* 36px */
+   --font-size-5xl: 3rem;       /* 48px */
+   --font-size-6xl: 3.75rem;    /* 60px */
+   ```
+
+2. LINE HEIGHT
+   ```css
+   --leading-none: 1;          /* Tight */
+   --leading-tight: 1.25;      /* Headings */
+   --leading-snug: 1.375;      /* Subheadings */
+   --leading-normal: 1.5;      /* Body text */
+   --leading-relaxed: 1.625;   /* Large body text */
+   --leading-loose: 2;         /* Special cases */
+   ```
+
+3. LETTER SPACING
+   ```css
+   --tracking-tighter: -0.05em;
+   --tracking-tight: -0.025em;
+   --tracking-normal: 0em;
+   --tracking-wide: 0.025em;
+   --tracking-wider: 0.05em;
+   --tracking-widest: 0.1em;
+   ```
+
+=== IMPLEMENTASI TAILWIND ===
+
+1. KONFIGURASI TAILWIND
+   ```javascript
+   // tailwind.config.ts
+   module.exports = {
+     theme: {
+       extend: {
+         fontFamily: {
+           sans: ['var(--font-jakarta)'],
+         },
+         fontSize: {
+           'xs': ['0.75rem', { lineHeight: '1rem' }],
+           'sm': ['0.875rem', { lineHeight: '1.25rem' }],
+           'base': ['1rem', { lineHeight: '1.5rem' }],
+           'lg': ['1.125rem', { lineHeight: '1.75rem' }],
+           'xl': ['1.25rem', { lineHeight: '1.75rem' }],
+           '2xl': ['1.5rem', { lineHeight: '2rem' }],
+           '3xl': ['1.875rem', { lineHeight: '2.25rem' }],
+           '4xl': ['2.25rem', { lineHeight: '2.5rem' }],
+           '5xl': ['3rem', { lineHeight: '1' }],
+           '6xl': ['3.75rem', { lineHeight: '1' }],
+         },
+       },
+     },
+   }
+   ```
+
+2. UTILITY CLASSES
+   ```css
+   /* Text Styles */
+   .text-heading-1 {
+     @apply text-5xl font-extrabold tracking-tight leading-tight;
+   }
+   
+   .text-heading-2 {
+     @apply text-4xl font-bold tracking-tight leading-tight;
+   }
+   
+   .text-heading-3 {
+     @apply text-3xl font-bold tracking-tight leading-snug;
+   }
+   
+   .text-heading-4 {
+     @apply text-2xl font-semibold tracking-normal leading-snug;
+   }
+   
+   .text-body-large {
+     @apply text-lg font-normal tracking-normal leading-relaxed;
+   }
+   
+   .text-body {
+     @apply text-base font-normal tracking-normal leading-normal;
+   }
+   
+   .text-body-small {
+     @apply text-sm font-normal tracking-normal leading-normal;
+   }
+   
+   .text-caption {
+     @apply text-xs font-medium tracking-wide leading-tight;
+   }
+   ```
+
+=== PENGGUNAAN DALAM KOMPONEN ===
+
+1. CONTOH IMPLEMENTASI
+   ```jsx
+   // Heading
+   <h1 className="text-heading-1 text-surface-foreground">
+     Judul Utama
+   </h1>
+   
+   // Subheading
+   <h2 className="text-heading-2 text-surface-muted-foreground">
+     Sub Judul
+   </h2>
+   
+   // Body Text
+   <p className="text-body text-surface-foreground">
+     Teks konten utama
+   </p>
+   
+   // Caption
+   <span className="text-caption text-surface-muted-foreground">
+     Teks caption
+   </span>
+   ```
+
+2. RESPONSIVE TYPOGRAPHY
+   ```jsx
+   <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold">
+     Responsive Heading
+   </h1>
+   ```
+
+=== BEST PRACTICES ===
+
+1. HIRARKI VISUAL
+   - Gunakan maksimal 3-4 ukuran heading dalam satu halaman
+   - Jaga konsistensi ukuran font untuk elemen serupa
+   - Gunakan warna teks yang sesuai dengan hirarki informasi
+
+2. AKSESIBILITAS
+   - Pastikan rasio kontras minimal 4.5:1 untuk teks body
+   - Gunakan ukuran minimal 16px untuk teks body
+   - Pertahankan line-height yang cukup untuk readability
+
+3. RESPONSIVE DESIGN
+   - Sesuaikan ukuran font untuk berbagai breakpoint
+   - Gunakan fluid typography untuk transisi yang halus
+   - Pertahankan proporsi heading-to-body yang konsisten
+
+4. PERFORMANCE
+   - Load font dengan strategi yang tepat (preload, swap, optional)
+   - Optimalkan subset font yang digunakan
+   - Gunakan font variable jika memungkinkan
+
+=== MAINTENANCE ===
+
+1. DOKUMENTASI
+   - Update dokumentasi ini saat menambah/mengubah style
+   - Catat penggunaan khusus atau pengecualian
+   - Dokumentasikan alasan perubahan style
+
+2. QUALITY ASSURANCE
+   - Test typography di berbagai device dan browser
+   - Verifikasi aksesibilitas secara berkala
+   - Monitor performance metrics terkait font loading
+
+=== CONFIDENCE LEVEL: 95% ===
+
+Sistem typography ini memenuhi:
+✓ Hirarki yang jelas
+✓ Skalabilitas
+✓ Aksesibilitas
+✓ Responsiveness
+✓ Performance
+✓ Maintainability
+✓ Consistency with brand

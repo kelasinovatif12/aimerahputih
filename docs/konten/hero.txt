@@ -1,0 +1,39 @@
+# Konten Hero Section AI Merah Putih
+
+## Tagline Utama
+"Membangkitkan Generasi Digital Tanah Air"
+
+## Slogan
+"Memadukan Kecerdasan Buatan dengan Semangat Nasionalisme untuk Indonesia Maju"
+
+## Deskripsi Singkat
+Platform pengembangan talenta digital yang menggabungkan kecanggihan AI dengan semangat Bhinneka Tunggal Ika. Kami membentuk generasi muda Indonesia yang siap memimpin revolusi teknologi dengan tetap menjunjung tinggi nilai-nilai kebangsaan.
+
+## Poin Kunci
+- 1000+ Talenta Muda Indonesia
+- Integrasi AI & Budaya
+- Mentor Ahli Nasional
+- Proyek Dampak Nasional
+
+## Visual Utama
+Deskripsi gambar hero:
+- Dua karakter utama (pria dan wanita) dengan pakaian modern yang memiliki unsur batik
+- Pria memegang bendera Merah Putih berkibar
+- Wanita memegang hologram AI berbentuk Garuda dengan efek futuristik
+- Background Candi Borobudur dengan overlay gradien teknologi
+- Elemen visual tambahan: particle effect merah-putih dan garis-garis sacred geometry
+
+## Color Scheme
+- Merah: #FF0000 (Bendera Indonesia)
+- Putih: #FFFFFF (Bendera Indonesia)
+- Emas: #FFD700 (Aksen Keagungan)
+- Biru Electric: #00FFFF (Elemen AI)
+
+## CTA Buttons
+1. "Mulai Perjalanan Digital" (Button Utama)
+2. "Pelajari Program" (Button Secondary)
+
+## Stats Highlight
+- 1000+ Talenta Bergabung
+- 50+ Proyek Nasional
+- 100% Fokus Indonesia

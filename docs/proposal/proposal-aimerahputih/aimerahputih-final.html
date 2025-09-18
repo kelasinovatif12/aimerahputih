@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROGRAM AI MERAH PUTIH - Untuk Indonesia Maju</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #fff;
+            padding: 1.2cm;
+            font-size: 14px;
+        }
+
+        /* HEADER DENGAN BENDERA INDONESIA */
+        .header-container {
+            background: linear-gradient(135deg, #ffffff, #f8f9fa);
+            border: 3px solid #dc2626;
+            border-radius: 12px;
+            padding: 25px 20px;
+            margin: -1.2cm -1.2cm 25px -1.2cm;
+            box-shadow: 0 8px 25px rgba(220, 38, 38, 0.15);
+            position: relative;
+            overflow: hidden;
+        }
+
+
+
+        .header-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+        }
+
+        .flag-section {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 15px;
+            gap: 15px;
+        }
+
+        .indonesia-flag {
+            width: 60px;
+            height: 40px;
+            border: 2px solid #333;
+            border-radius: 4px;
+            background: linear-gradient(180deg, #dc2626 50%, #ffffff 50%);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+            flex-shrink: 0;
+        }
+
+        .main-title {
+            color: #1f2937;
+            font-size: 36px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin: 0;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+            line-height: 1.2;
+        }
+
+        .main-title .merah-putih {
+            color: #dc2626;
+            font-weight: 900;
+        }
+
+        .sub-title {
+            color: #dc2626;
+            font-size: 18px;
+            font-weight: 700;
+            font-style: italic;
+            margin: 15px 0;
+            text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+        }
+
+        .cta-banner {
+            background: linear-gradient(135deg, #dc2626, #991b1b);
+            color: white;
+            font-size: 16px;
+            font-weight: 800;
+            text-align: center;
+            padding: 12px 20px;
+            margin: 15px 0 0 0;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        h3 {
+            color: #1f2937;
+            font-size: 18px;
+            font-weight: 700;
+            margin: 18px 0 10px 0;
+        }
+
+        h4 {
+            color: #374151;
+            font-size: 16px;
+            font-weight: 600;
+            margin: 14px 0 8px 0;
+        }
+
+        p,
+        li {
+            margin-bottom: 6px;
+            text-align: justify;
+            font-size: 14px;
+        }
+
+        ul {
+            margin-left: 18px;
+            margin-bottom: 10px;
+        }
+
+        hr {
+            border: none;
+            height: 2px;
+            background: linear-gradient(to right, #dc2626, #7c2d12);
+            margin: 18px 0;
+        }
+
+        .diagram {
+            text-align: center;
+            margin: 14px 0;
+            page-break-inside: avoid;
+        }
+
+        .diagram img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #e5e5e5;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 14px 0;
+            font-size: 13px;
+            page-break-inside: avoid;
+        }
+
+        th,
+        td {
+            border: 1px solid #d1d5db;
+            padding: 8px 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #dc2626;
+            color: white;
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        tr:nth-child(even) {
+            background-color: #fef2f2;
+        }
+
+        blockquote {
+            background: #fef2f2;
+            border-left: 4px solid #dc2626;
+            padding: 14px;
+            margin: 14px 0;
+            font-style: italic;
+            font-size: 14px;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .highlight-section {
+            background: #f9fafb;
+            border: 1px solid #e5e7eb;
+            padding: 14px;
+            border-radius: 8px;
+            margin: 14px 0;
+        }
+
+        .highlight-section h4 {
+            margin-top: 0;
+            color: #dc2626;
+        }
+
+        .contact-section {
+            background: #1f2937;
+            color: white;
+            padding: 16px;
+            border-radius: 8px;
+            margin: 18px 0;
+        }
+
+        .contact-section h3,
+        .contact-section h4 {
+            color: white;
+            margin-top: 0;
+        }
+
+        .program-highlights {
+            background: linear-gradient(135deg, #fef2f2, #fee2e2);
+            border: 2px solid #fecaca;
+            padding: 14px;
+            border-radius: 8px;
+            margin: 14px 0;
+        }
+
+        .program-highlights ul {
+            margin-left: 0;
+            list-style: none;
+        }
+
+        .program-highlights li {
+            margin-bottom: 8px;
+            padding-left: 8px;
+        }
+
+        .final-cta {
+            background: linear-gradient(135deg, #dc2626, #991b1b);
+            color: white;
+            padding: 16px 20px;
+            text-align: center;
+            font-weight: 700;
+            font-size: 18px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3);
+        }
+
+        .footer {
+            margin-top: 20px;
+            padding-top: 14px;
+            border-top: 1px solid #e5e7eb;
+            font-size: 12px;
+            color: #6b7280;
+            text-align: center;
+            font-style: italic;
+        }
+
+        @page {
+            margin: 1.2cm;
+            size: A4;
+        }
+
+        @media print {
+            body {
+                padding: 0;
+            }
+
+            .header-container {
+                margin: 0 0 25px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- HEADER DENGAN BENDERA INDONESIA YANG JELAS -->
+    <div class="header-container">
+        <div class="header-content">
+            <div class="flag-section">
+                <div class="indonesia-flag"></div>
+                <div class="main-title">
+                    PROGRAM <span class="merah-putih">AI MERAH PUTIH</span>
+                </div>
+                <div class="indonesia-flag"></div>
+            </div>
+            <div class="sub-title">
+                Untuk Indonesia Maju: Kebangkitan Generasi Muda Menguasai Teknologi AI
+            </div>
+            <div class="cta-banner">
+                🚀 MENCETAK RATUSAN TALENTA UNGGUL AI ENGINEER INDONESIA SECARA GRATIS
+            </div>
+        </div>
+    </div>
+
+    <hr>
+
+    <h3>📊 URGENSI TRANSFORMASI DIGITAL</h3>
+
+    <div class="diagram">
+        <img src="diagram1-horizontal-hd.png" alt="Urgensi Transformasi Digital - Horizontal Layout"
+            style="max-height: 280px;">
+    </div>
+
+    <p>Investasi AI global menunjukkan peningkatan yang sangat signifikan dalam dekade terakhir. Gelombang PHK massal
+        yang melanda sektor teknologi dan kekhawatiran pekerja Indonesia akan dampak otomatisasi menjadi tantangan
+        serius. Indonesia harus segera mempersiapkan SDM unggul yang siap memimpin revolusi teknologi Artificial
+        Intelligence.</p>
+
+    <hr>
+
+    <h3>🎯 SOLUSI STRATEGIS: PROGRAM AI MERAH PUTIH</h3>
+
+    <h4>KONSEP PROGRAM</h4>
+
+    <div class="diagram">
+        <img src="konsep-program-hd.png" alt="Konsep Program AI Merah Putih Multi-Segmen" style="max-height: 350px;">
+    </div>
+
+    <p>Program AI Merah Putih hadir sebagai <strong>wadah strategis untuk mendidik dan melatih talenta muda
+            Indonesia</strong> dengan keahlian Artificial Intelligence yang akan mengubah masa depan bangsa. Mengingat
+        teknologi AI memiliki cakupan yang sangat luas dan dapat diterapkan di berbagai sektor, program ini dirancang
+        untuk menjangkau beragam bidang - mulai dari akademisi hingga ekonomi kerakyatan. <strong>Inilah saatnya
+            Indonesia memiliki generasi yang tidak hanya menggunakan teknologi, tetapi menguasai dan
+            menciptakannya.</strong></p>
+
+    <h4>IMPLEMENTASI TAHAP PERTAMA: PROGRAM AI ENGINEER UNTUK MAHASISWA</h4>
+
+    <div class="diagram">
+        <img src="diagram3-mahasiswa-hd.png" alt="Alur Implementasi Program - Fokus Mahasiswa"
+            style="max-height: 250px;">
+    </div>
+
+    <p><strong>Program AI Merah Putih dimulai dengan implementasi untuk kalangan mahasiswa terlebih dahulu.</strong>
+        Proses rekrutmen terbuka untuk seluruh mahasiswa Indonesia, dilanjutkan dengan seleksi kemampuan dan komitmen,
+        kemudian training intensif selama 1 bulan dengan pembelajaran AI mendalam. Output program ini adalah <strong>AI
+            Engineer profesional yang siap berkarir di era digital</strong> dan menjadi pelopor transformasi teknologi
+        Indonesia.</p>
+
+    <hr>
+
+    <h3>💡 DAMPAK STRATEGIS NASIONAL</h3>
+
+    <h4>TRANSFORMASI SDM INDONESIA</h4>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Aspek</th>
+                <th>Mahasiswa Sebelumnya</th>
+                <th>Setelah PROGRAM AI MERAH PUTIH</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Keahlian Teknis</strong></td>
+                <td>Pembelajaran teori konvensional</td>
+                <td>AI Engineer dengan keahlian praktis</td>
+            </tr>
+            <tr>
+                <td><strong>Kesiapan Kerja</strong></td>
+                <td>Gap skill dengan industri</td>
+                <td>Siap terjun langsung ke dunia kerja</td>
+            </tr>
+            <tr>
+                <td><strong>Peluang Karir</strong></td>
+                <td>Terbatas pada bidang konvensional</td>
+                <td>Akses ke profesi AI masa depan</td>
+            </tr>
+            <tr>
+                <td><strong>Kontribusi Nasional</strong></td>
+                <td>Konsumer teknologi</td>
+                <td>Pencipta dan inovator teknologi AI</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <hr>
+
+    <div class="highlight-section">
+        <h4>REQUIREMENTS PROGRAM AI ENGINEER</h4>
+        <ul style="list-style-type: disc; margin-left: 20px;">
+            <li><strong>Mahasiswa aktif minimal semester 5</strong></li>
+            <li><strong>Program Studi:</strong> Teknik Informatika, Sistem Informasi, Ilmu Komputer, atau jurusan IT relevan lainnya</li>
+            <li><strong>Memiliki laptop/komputer dengan spesifikasi memadai</strong></li>
+            <li><strong>Koneksi internet yang stabil</strong></li>
+        </ul>
+    </div>
+
+    <hr>
+
+    <div class="contact-section" style="padding: 12px; margin: 12px 0;">
+        <h3 style="margin-bottom: 8px;">📞 INFORMASI & PENDAFTARAN</h3>
+        <p style="margin: 4px 0;">🌐 <strong>Website:</strong> <a href="https://www.aimerahputih.com"
+                style="color: #fbbf24; text-decoration: none;">www.aimerahputih.com</a> | 📱 <strong>WhatsApp:</strong>
+            <a href="https://wa.me/6285712208535" style="color: #fbbf24; text-decoration: none;">+62 857-1220-8535</a> |
+            📧 <strong>Email:</strong> <a href="mailto:aiindonesiakreatif@gmail.com"
+                style="color: #fbbf24; text-decoration: none;">aiindonesiakreatif@gmail.com</a>
+        </p>
+    </div>
+
+    <div class="highlight-section">
+        <h4>PROGRAM KHUSUS MAHASISWA INDONESIA</h4>
+        <p><strong>Implementasi tahap pertama Program AI Merah Putih</strong> dikhususkan untuk <strong>mahasiswa IT
+                seluruh Indonesia</strong> yang ingin menjadi AI Engineer profesional. Program ini 100%
+            <strong>GRATIS</strong> tanpa dipungut biaya apapun.
+        </p>
+
+        <p><strong>Tujuan Program:</strong> Menghasilkan AI Engineer Indonesia yang siap berkompetisi di era digital
+            global, mampu menciptakan solusi teknologi AI, dan menjadi pelopor transformasi digital bangsa.</p>
+    </div>
+
+    <hr>
+
+    <div class="final-cta">
+        SAATNYA INDONESIA MEMIMPIN TEKNOLOGI DIGITAL!
+    </div>
+</body>
+
+</html>

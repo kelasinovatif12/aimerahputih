@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SILABUS PELATIHAN AI MERAH PUTIH - Program Mahasiswa</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(220, 38, 38, 0.3);
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .header h2 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 5px;
+            opacity: 0.9;
+        }
+
+        .header h3 {
+            font-size: 1.2rem;
+            font-weight: 400;
+            opacity: 0.8;
+        }
+
+        .content {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .week-section {
+            margin-bottom: 40px;
+            border-left: 4px solid #dc2626;
+            padding-left: 20px;
+        }
+
+        .week-title {
+            background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+            color: white;
+            padding: 15px 20px;
+            border-radius: 10px;
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .meeting-section {
+            margin-bottom: 25px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            border: 1px solid #e9ecef;
+        }
+
+        .meeting-title {
+            color: #dc2626;
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #dc2626;
+            padding-bottom: 5px;
+        }
+
+        .session {
+            margin-bottom: 15px;
+            padding: 15px;
+            background: white;
+            border-radius: 8px;
+            border-left: 3px solid #dc2626;
+        }
+
+        .session-title {
+            font-weight: 600;
+            color: #2d3748;
+            margin-bottom: 10px;
+            font-size: 1rem;
+        }
+
+        .session-content {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .session-content li {
+            padding: 5px 0;
+            position: relative;
+            padding-left: 20px;
+        }
+
+        .session-content li:before {
+            content: "•";
+            color: #dc2626;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        .session-content li strong {
+            color: #dc2626;
+        }
+
+        .info-section {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            border-radius: 15px;
+            padding: 25px;
+            margin: 30px 0;
+            border: 2px solid #dc2626;
+        }
+
+        .info-section h3 {
+            color: #dc2626;
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .info-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid #dee2e6;
+        }
+
+        .info-card h4 {
+            color: #dc2626;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .contact-info {
+            background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .contact-info h3 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .contact-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+
+        .footer p {
+            font-style: italic;
+            color: #6c757d;
+            margin-bottom: 10px;
+        }
+
+        .footer .brand {
+            font-weight: 700;
+            color: #dc2626;
+            font-size: 1.2rem;
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+
+            .container {
+                max-width: none;
+                padding: 0;
+            }
+
+            .header {
+                background: #dc2626 !important;
+                -webkit-print-color-adjust: exact;
+            }
+
+            .week-title {
+                background: #dc2626 !important;
+                -webkit-print-color-adjust: exact;
+            }
+
+            .contact-info {
+                background: #dc2626 !important;
+                -webkit-print-color-adjust: exact;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+
+            .content {
+                padding: 20px;
+            }
+
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🇮🇩 SILABUS PELATIHAN AI MERAH PUTIH 🇮🇩</h1>
+            <h2>Program Mahasiswa: AI Engineer Profesional</h2>
+            <h3>Durasi: 1 Bulan (4 Minggu) - 2x Pertemuan per Minggu</h3>
+        </div>
+
+        <div class="content">
+            <!-- MINGGU 1 -->
+            <div class="week-section">
+                <div class="week-title">MINGGU 1: FONDASI ARTIFICIAL INTELLIGENCE</div>
+
+                <div class="meeting-section">
+                    <div class="meeting-title">Pertemuan 1: Pengenalan Konsep AI</div>
+
+                    <div class="session">
+                        <div class="session-title">Sesi 1: Fundamental Artificial Intelligence</div>
+                        <ul class="session-content">
+                            <li><strong>Definisi dan konsep dasar Artificial Intelligence</strong></li>
+                            <li>Aplikasi AI dalam berbagai sektor industri</li>
+                            <li>Perbedaan AI, Machine Learning, dan Deep Learning</li>
+                            <li>Prospek karir di bidang AI di Indonesia</li>
+                        </ul>
+                    </div>
+
+                    <div class="session">
+                        <div class="session-title">Sesi 2: Persiapan Lingkungan Pengembangan</div>
+                        <ul class="session-content">
+                            <li><strong>Instalasi Python dan tools pengembangan</strong></li>
+                            <li>Pengenalan Jupyter Notebook</li>
+                            <li>Konfigurasi Google Colab untuk pembelajaran</li>
+                            <li>Praktikum dasar pemrograman Python</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="meeting-section">
+                    <div class="meeting-title">Pertemuan 2: Analisis dan Pengolahan Data</div>
+
+                    <div class="session">
+                        <div class="session-title">Sesi 3: Konsep Data Science</div>
+                        <ul class="session-content">
+                            <li><strong>Klasifikasi jenis-jenis data (struktur, semi-struktur, tidak
+                                    terstruktur)</strong></li>
+                            <li>Metodologi pengumpulan dan pembersihan data</li>
+                            <li>Tools pengolahan data (Pandas, NumPy)</li>
+                            <li>Praktikum pengolahan dataset</li>
+                        </ul>
+                    </div>
+
+                    <div class="session">
+                        <div class="session-title">Sesi 4: Visualisasi dan Analisis Data</div>
+                        <ul class="session-content">
+                            <li><strong>Teknik visualisasi data yang efektif</strong></li>
+                            <li>Tools visualisasi (Matplotlib, Seaborn)</li>
+                            <li>Praktikum pembuatan grafik dan chart</li>
+                            <li>Interpretasi dan presentasi hasil analisis</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MINGGU 2 -->
+            <div class="week-section">
+                <div class="week-title">MINGGU 2: MACHINE LEARNING FUNDAMENTAL</div>
+
+                <div class="meeting-section">
+                    <div class="meeting-title">Pertemuan 3: Konsep Machine Learning</div>
+
+                    <div class="session">
+                        <div class="session-title">Sesi 5: Teori Machine Learning</div>
+                        <ul class="session-content">
+                            <li><strong>Prinsip dasar Machine Learning dan workflow</strong></li>
+                            <li>Klasifikasi algoritma ML (Supervised, Unsupervised, Reinforcement)</li>
+                            <li>Metodologi training, validation, dan testing</li>
+                            <li>Praktikum implementasi algoritma dasar</li>
+                        </ul>
+                    </div>
+
+                    <div class="session">
+                        <div class="session-title">Sesi 6: Algoritma Machine Learning</div>
+                        <ul class="session-content">
+                            <li><strong>Linear Regression untuk prediksi numerik</strong></li>
+                            <li>Decision Tree untuk klasifikasi</li>
+                            <li>K-Nearest Neighbors untuk pattern recognition</li>
+                            <li>Praktikum dengan dataset real</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="meeting-section">
+                    <div class="meeting-title">Pertemuan 4: Implementasi Machine Learning</div>
+
+                    <div class="session">
+                        <div class="session-title">Sesi 7: Project Mini - Sistem Prediksi</div>
+                        <ul class="session-content">
+                            <li><strong>Pengembangan model prediksi nilai akademik</strong></li>
+                            <li>Proses pengumpulan dan preprocessing data</li>
+                            <li>Training dan optimasi model</li>
+                            <li>Evaluasi performa model</li>
+                        </ul>
+                    </div>
+
+                    <div class="session">
+                        <div class="session-title">Sesi 8: Project Mini - Sistem Klasifikasi</div>
+                        <ul class="session-content">
+                            <li><strong>Implementasi sistem klasifikasi data</strong></li>
+                            <li>Studi kasus: klasifikasi email spam/non-spam</li>
+                            <li>Praktikum dengan dataset industri</li>
+                            <li>Presentasi hasil implementasi</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MINGGU 3 -->
+            <div class="week-section">
+                <div class="week-title">MINGGU 3: DEEP LEARNING & AI MODERN</div>
+
+                <div class="meeting-section">
+                    <div class="meeting-title">Pertemuan 5: Neural Networks</div>
+
+                    <div class="session">
+                        <div class="session-title">Sesi 9: Arsitektur Neural Networks</div>
+                        <ul class="session-content">
+                            <li><strong>Konsep dasar Neural Networks dan arsitektur</strong></li>
+                            <li>Prinsip kerja perceptron dan multilayer perceptron</li>
+                            <li>Perbedaan dengan algoritma Machine Learning tradisional</li>
+                            <li>Praktikum dengan TensorFlow/Keras</li>
+                        </ul>
+                    </div>
+
+                    <div class="session">
+                        <div class="session-title">Sesi 10: Computer Vision</div>
+                        <ul class="session-content">
+                            <li><strong>Implementasi AI untuk pengenalan gambar</strong></li>
+                            <li>Konsep Convolutional Neural Networks (CNN)</li>
+                            <li>Praktikum dengan pre-trained models</li>
+                            <li>Project: Face Detection System</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="meeting-section">
+                    <div class="meeting-title">Pertemuan 6: Natural Language Processing</div>
+
+                    <div class="session">
+                        <div class="session-title">Sesi 11: Pemrosesan Bahasa Alami</div>
+                        <ul class="session-content">
+                            <li><strong>Metodologi AI dalam pemahaman bahasa manusia</strong></li>
+                            <li>Aplikasi: ChatGPT, Google Translate, sentiment analysis</li>
+                            <li>Praktikum dengan language models</li>
+                            <li>Project: Chatbot System</li>
+                        </ul>
+                    </div>
+
+                    <div class="session">
+                        <div class="session-title">Sesi 12: AI Modern dan Transformers</div>
+                        <ul class="session-content">
+                            <li><strong>Teknologi AI terkini dan perkembangan</strong></li>
+                            <li>Arsitektur Transformer, BERT, GPT</li>
+                            <li>Demonstrasi model AI state-of-the-art</li>
+                            <li>Diskusi tren dan masa depan AI</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MINGGU 4 -->
+            <div class="week-section">
+                <div class="week-title">MINGGU 4: PRAKTIK DI PEKERJAAN NYATA & CAREER PREPARATION</div>
+
+                <div class="meeting-section">
+                    <div class="meeting-title">Pertemuan 7: Prompt Engineering dan Troubleshooting</div>
+
+                    <div class="session">
+                        <div class="session-title">Sesi 13: Prompt Engineering untuk AI</div>
+                        <ul class="session-content">
+                            <li><strong>Konsep dan teknik prompt engineering</strong></li>
+                            <li>Best practices dalam merancang prompt yang efektif</li>
+                            <li>Troubleshooting AI model dengan prompt optimization</li>
+                            <li>Praktikum prompt engineering untuk berbagai use case</li>
+                        </ul>
+                    </div>
+
+                    <div class="session">
+                        <div class="session-title">Sesi 14: Troubleshooting dan Optimasi AI</div>
+                        <ul class="session-content">
+                            <li><strong>Identifikasi dan solusi masalah AI model</strong></li>
+                            <li>Debugging techniques untuk machine learning</li>
+                            <li>Performance optimization dan model tuning</li>
+                            <li><strong>Troubleshooting sistem teknologi secara umum</strong></li>
+                            <li><strong>Analisis dan diagnosis masalah infrastruktur digital</strong></li>
+                            <li><strong>Teknik troubleshooting untuk berbagai platform dan sistem</strong></li>
+                            <li>Case study troubleshooting di industri</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="meeting-section">
+                    <div class="meeting-title">Pertemuan 8: Praktik di Pekerjaan Nyata</div>
+
+                    <div class="session">
+                        <div class="session-title">Sesi 15: Contoh Implementasi AI di Industri</div>
+                        <ul class="session-content">
+                            <li><strong>Studi kasus AI di perusahaan teknologi</strong></li>
+                            <li>Implementasi AI untuk e-commerce dan recommendation system</li>
+                            <li>AI untuk customer service dan chatbot</li>
+                            <li>AI untuk analisis data dan business intelligence</li>
+                            <li><strong>AI untuk monitoring dan maintenance sistem</strong></li>
+                            <li><strong>Implementasi AI dalam troubleshooting otomatis</strong></li>
+                            <li><strong>Sistem AI untuk deteksi dan pencegahan masalah teknologi</strong></li>
+                            <li>Demo project berdasarkan kebutuhan industri</li>
+                        </ul>
+                    </div>
+
+                    <div class="session">
+                        <div class="session-title">Sesi 16: Career Development dan Peluang Kerja</div>
+                        <ul class="session-content">
+                            <li><strong>Landscape karir di industri AI Indonesia</strong></li>
+                            <li>Kompetensi yang dibutuhkan pasar kerja</li>
+                            <li>Strategi pengembangan portfolio profesional</li>
+                            <li>Teknik interview untuk posisi AI</li>
+                            <li>Networking dengan praktisi industri</li>
+                            <li><strong>Peluang karir di bidang troubleshooting dan maintenance sistem</strong></li>
+                            <li><strong>Kompetensi troubleshooting yang dibutuhkan industri</strong></li>
+                            <li><strong>Informasi peluang kerja dan internship untuk mahasiswa D3/S1</strong></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- METODE PEMBELAJARAN -->
+            <div class="info-section">
+                <h3>📚 METODE PEMBELAJARAN</h3>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>1. Project-Based Learning</h4>
+                        <ul class="session-content">
+                            <li><strong>Implementasi langsung</strong> dengan tools dan teknologi AI terkini</li>
+                            <li>Pembelajaran berbasis project yang aplikatif</li>
+                            <li>Hands-on experience dengan dataset industri</li>
+                        </ul>
+                    </div>
+                    <div class="info-card">
+                        <h4>2. Collaborative Learning</h4>
+                        <ul class="session-content">
+                            <li><strong>Pembelajaran kolaboratif</strong> dalam kelompok kecil</li>
+                            <li>Diskusi dan sharing knowledge</li>
+                            <li>Mentoring dari praktisi AI berpengalaman</li>
+                        </ul>
+                    </div>
+                    <div class="info-card">
+                        <h4>3. Flexible Learning Environment</h4>
+                        <ul class="session-content">
+                            <li><strong>Kombinasi pembelajaran online dan offline</strong></li>
+                            <li>Akses materi pembelajaran yang fleksibel</li>
+                            <li>Sistem pendukung pembelajaran yang komprehensif</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- KOMPETENSI -->
+            <div class="info-section">
+                <h3>🎯 KOMPETENSI YANG AKAN DICAPAI</h3>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Technical Competencies</h4>
+                        <ul class="session-content">
+                            <li>Python Programming untuk AI</li>
+                            <li>Jupyter Notebook & Google Colab</li>
+                            <li>Pandas, NumPy, Matplotlib</li>
+                            <li>TensorFlow/Keras Framework</li>
+                            <li>Pre-trained AI Models</li>
+                        </ul>
+                    </div>
+                    <div class="info-card">
+                        <h4>Core Skills</h4>
+                        <ul class="session-content">
+                            <li>Pemahaman mendalam konsep AI dan Machine Learning</li>
+                            <li>Kemampuan analisis dan pengolahan data</li>
+                            <li>Kompetensi pengembangan model AI</li>
+                            <li>Pemahaman teknologi AI modern</li>
+                            <li><strong>Kemampuan troubleshooting sistem teknologi</strong></li>
+                            <li><strong>Analisis dan diagnosis masalah infrastruktur digital</strong></li>
+                            <li>Readiness untuk pengembangan karir</li>
+                        </ul>
+                    </div>
+                    <div class="info-card">
+                        <h4>Project Portfolio</h4>
+                        <ul class="session-content">
+                            <li>Machine Learning Prediction System</li>
+                            <li>Computer Vision Application</li>
+                            <li>Natural Language Processing System</li>
+                            <li>Prompt Engineering dan Troubleshooting Project</li>
+                            <li><strong>Sistem AI untuk Monitoring dan Troubleshooting</strong></li>
+                            <li><strong>Project AI untuk Maintenance Otomatis</strong></li>
+                            <li>Demo project berdasarkan kebutuhan industri</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRASYARAT -->
+            <div class="info-section">
+                <h3>📋 PRASYARAT PESERTA</h3>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Kompetensi Wajib:</h4>
+                        <ul class="session-content">
+                            <li><strong>Motivasi belajar</strong> yang tinggi</li>
+                            <li><strong>Perangkat komputer</strong> dengan koneksi internet</li>
+                            <li><strong>Matematika dasar</strong> (tingkat SMA)</li>
+                            <li><strong>Kemampuan bahasa Inggris</strong> dasar (untuk dokumentasi teknis)</li>
+                        </ul>
+                    </div>
+                    <div class="info-card">
+                        <h4>Tidak Diperlukan:</h4>
+                        <ul class="session-content">
+                            <li>Pengalaman pemrograman sebelumnya</li>
+                            <li>Spesifikasi komputer tinggi</li>
+                            <li>Background IT/Computer Science</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- INFORMASI PROGRAM -->
+            <div class="info-section">
+                <h3>ℹ️ INFORMASI PROGRAM</h3>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Program</h4>
+                        <p>AI MERAH PUTIH - Pelatihan AI untuk Mahasiswa</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Durasi</h4>
+                        <p>1 Bulan (4 Minggu)</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Pertemuan</h4>
+                        <p>2x per minggu (total 8 pertemuan)</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Format</h4>
+                        <p>Blended Learning (Online + Offline)</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Biaya</h4>
+                        <p><strong>100% GRATIS</strong></p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Output</h4>
+                        <p>AI Engineer Profesional</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Fokus</h4>
+                        <p>Praktik di Pekerjaan Nyata & Peluang Karir</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- KONTAK -->
+            <div class="contact-info">
+                <h3>📞 HUBUNGI KAMI</h3>
+                <div class="contact-grid">
+                    <div class="contact-item">
+                        <strong>WhatsApp</strong><br>
+                        +62 857-1220-8535
+                    </div>
+                    <div class="contact-item">
+                        <strong>Email</strong><br>
+                        aiindonesiakreatif@gmail.com
+                    </div>
+                    <div class="contact-item">
+                        <strong>Instagram</strong><br>
+                        @kelasinovatif
+                    </div>
+                    <div class="contact-item">
+                        <strong>YouTube</strong><br>
+                        @aiindonesiakreatif
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer">
+                <p><em>"Program ini dirancang untuk memastikan setiap mahasiswa Indonesia siap menjadi AI Engineer
+                        profesional yang berkontribusi pada kemajuan teknologi bangsa"</em> 🇮🇩</p>
+                <div class="brand">AI MERAH PUTIH</div>
+                <p><em>Kebangkitan AI Generasi Muda Indonesia</em></p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

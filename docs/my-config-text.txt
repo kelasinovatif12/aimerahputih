@@ -1,0 +1,353 @@
+# Dokumentasi Konfigurasi Sistem Typography dan Warna
+
+## 1. TYPOGRAPHY SYSTEM
+
+### 1.1 Font Family
+- Primary Font: Plus Jakarta Sans
+- Fallback Fonts: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif
+
+### 1.2 Font Weights
+- Regular: 400
+- Medium: 500
+- Semibold: 600
+- Bold: 700
+- Extra Bold: 800
+
+### 1.3 Font Sizes (Fluid Typography)
+```css
+- xs: 0.75rem (12px)
+- sm: 0.875rem (14px)
+- base: 1rem (16px)
+- lg: 1.125rem (18px)
+- xl: 1.25rem (20px)
+- 2xl: 1.5rem (24px)
+- 3xl: 1.875rem (30px)
+- 4xl: 2.25rem (36px)
+- 5xl: 3rem (48px)
+- 6xl: 3.75rem (60px)
+```
+
+### 1.4 Fluid Typography Scales
+```css
+- fluid-sm: clamp(0.875rem, 0.875rem + 0.5vw, 1rem)
+- fluid-base: clamp(1rem, 1rem + 0.5vw, 1.125rem)
+- fluid-lg: clamp(1.125rem, 1.125rem + 0.5vw, 1.25rem)
+- fluid-xl: clamp(1.25rem, 1.25rem + 1vw, 1.5rem)
+- fluid-2xl: clamp(1.5rem, 1.5rem + 1.5vw, 2rem)
+- fluid-3xl: clamp(2rem, 2rem + 2vw, 2.5rem)
+- fluid-4xl: clamp(2.5rem, 2.5rem + 2.5vw, 3.5rem)
+```
+
+### 1.5 Line Heights
+- none: 1
+- tight: 1.25
+- snug: 1.375
+- normal: 1.5
+- relaxed: 1.625
+- loose: 2
+
+### 1.6 Letter Spacing
+- tighter: -0.05em
+- tight: -0.025em
+- normal: 0
+- wide: 0.025em
+- wider: 0.05em
+- widest: 0.1em
+
+### 1.7 Text Styles
+```css
+.text-heading-1 {
+  font-size: fluid-4xl
+  font-weight: 800 (extrabold)
+  letter-spacing: tight
+  line-height: tight
+}
+
+.text-heading-2 {
+  font-size: fluid-3xl
+  font-weight: 700 (bold)
+  letter-spacing: tight
+  line-height: tight
+}
+
+.text-heading-3 {
+  font-size: fluid-2xl
+  font-weight: 700 (bold)
+  letter-spacing: tight
+  line-height: snug
+}
+
+.text-heading-4 {
+  font-size: fluid-xl
+  font-weight: 600 (semibold)
+  letter-spacing: normal
+  line-height: snug
+}
+
+.text-body-large {
+  font-size: fluid-lg
+  font-weight: 400 (normal)
+  letter-spacing: normal
+  line-height: relaxed
+}
+
+.text-body {
+  font-size: fluid-base
+  font-weight: 400 (normal)
+  letter-spacing: normal
+  line-height: normal
+}
+
+.text-body-small {
+  font-size: fluid-sm
+  font-weight: 400 (normal)
+  letter-spacing: normal
+  line-height: normal
+}
+
+.text-caption {
+  font-size: xs
+  font-weight: 500 (medium)
+  letter-spacing: wide
+  line-height: tight
+}
+```
+
+## 2. COLOR SYSTEM
+
+### 2.1 Brand Colors (Merah Indonesia)
+```css
+--color-brand: 351 100% 50% (#FF0027)
+--color-brand-foreground: 0 0% 100%
+--color-brand-50: 351 100% 95%
+--color-brand-100: 351 100% 90%
+--color-brand-200: 351 100% 80%
+--color-brand-300: 351 100% 70%
+--color-brand-400: 351 100% 60%
+--color-brand-500: 351 100% 50%
+--color-brand-600: 351 100% 40%
+--color-brand-700: 351 100% 30%
+--color-brand-800: 351 100% 20%
+--color-brand-900: 351 100% 10%
+```
+
+### 2.2 Surface Colors
+```css
+--color-surface: 0 0% 100%
+--color-surface-foreground: 351 100% 50%
+--color-surface-muted: 0 0% 96%
+--color-surface-muted-foreground: 0 0% 45%
+--color-surface-inverted: 351 100% 50%
+--color-surface-inverted-foreground: 0 0% 100%
+```
+
+### 2.3 Interactive Colors (Biru)
+```css
+--color-interactive: 213 91% 47%
+--color-interactive-foreground: 0 0% 100%
+--color-interactive-hover: 213 91% 40%
+--color-interactive-active: 213 91% 35%
+--color-interactive-disabled: 213 91% 80%
+```
+
+### 2.4 Accent Colors
+```css
+Primary:
+--color-accent-primary: 351 100% 50%
+--color-accent-primary-foreground: 0 0% 100%
+--color-accent-primary-hover: 351 100% 45%
+--color-accent-primary-active: 351 100% 40%
+
+Secondary:
+--color-accent-secondary: 213 91% 47%
+--color-accent-secondary-foreground: 0 0% 100%
+--color-accent-secondary-hover: 213 91% 40%
+--color-accent-secondary-active: 213 91% 35%
+```
+
+### 2.5 Feedback Colors
+```css
+Success:
+--color-feedback-success: 142 76% 36%
+--color-feedback-success-foreground: 0 0% 100%
+
+Warning:
+--color-feedback-warning: 38 95% 47%
+--color-feedback-warning-foreground: 0 0% 100%
+
+Error:
+--color-feedback-error: 351 100% 50%
+--color-feedback-error-foreground: 0 0% 100%
+
+Info:
+--color-feedback-info: 213 91% 47%
+--color-feedback-info-foreground: 0 0% 100%
+```
+
+### 2.6 Component Colors
+```css
+Button Primary:
+--button-primary-bg: var(--color-brand)
+--button-primary-text: var(--color-brand-foreground)
+--button-primary-hover: var(--color-brand-600)
+--button-primary-active: var(--color-brand-700)
+--button-primary-disabled: var(--color-brand-200)
+
+Button Secondary:
+--button-secondary-bg: var(--color-surface)
+--button-secondary-text: var(--color-brand)
+--button-secondary-hover: var(--color-surface-muted)
+--button-secondary-active: var(--color-brand-50)
+--button-secondary-disabled: var(--color-surface-muted)
+```
+
+### 2.7 UI Colors
+```css
+--color-border: 351 100% 90%
+--color-ring: var(--color-brand)
+```
+
+### 2.8 Chart Colors (Tema Indonesia)
+```css
+--chart-1: 351 100% 50% (Merah)
+--chart-2: 0 0% 100% (Putih)
+--chart-3: 213 91% 47% (Biru)
+--chart-4: 45 93% 47% (Emas)
+--chart-5: 142 76% 36% (Hijau)
+```
+
+## 3. DARK MODE
+
+### 3.1 Surface Colors (Dark)
+```css
+--color-surface: 223 39% 11%
+--color-surface-foreground: 0 0% 98%
+--color-surface-muted: 223 30% 20%
+--color-surface-muted-foreground: 0 0% 70%
+--color-surface-inverted: 0 0% 100%
+--color-surface-inverted-foreground: 223 39% 11%
+```
+
+### 3.2 Brand Colors (Dark)
+```css
+--color-brand: 351 90% 60%
+--color-brand-foreground: 0 0% 100%
+--color-brand-50: 351 90% 97%
+--color-brand-100: 351 90% 90%
+--color-brand-200: 351 90% 80%
+--color-brand-300: 351 90% 70%
+--color-brand-400: 351 90% 65%
+--color-brand-500: 351 90% 60%
+--color-brand-600: 351 90% 55%
+--color-brand-700: 351 90% 45%
+--color-brand-800: 351 90% 35%
+--color-brand-900: 351 90% 25%
+```
+
+### 3.3 Accent Colors (Dark)
+```css
+Primary:
+--color-accent-primary: 351 90% 60%
+--color-accent-primary-foreground: 0 0% 100%
+--color-accent-primary-hover: 351 90% 55%
+--color-accent-primary-active: 351 90% 50%
+
+Secondary:
+--color-accent-secondary: 213 85% 60%
+--color-accent-secondary-foreground: 0 0% 100%
+--color-accent-secondary-hover: 213 85% 55%
+--color-accent-secondary-active: 213 85% 50%
+```
+
+### 3.4 Feedback Colors (Dark)
+```css
+--color-feedback-success: 142 70% 45%
+--color-feedback-warning: 38 90% 55%
+--color-feedback-error: 351 90% 60%
+--color-feedback-info: 213 85% 60%
+```
+
+### 3.5 UI Colors (Dark)
+```css
+--color-border: 223 30% 25%
+--color-ring: 351 90% 60%
+```
+
+### 3.6 Chart Colors (Dark)
+```css
+--chart-1: 351 90% 60% (Merah)
+--chart-2: 0 0% 90% (Putih)
+--chart-3: 213 85% 60% (Biru)
+--chart-4: 45 85% 55% (Emas)
+--chart-5: 142 70% 45% (Hijau)
+```
+
+## 4. UTILITIES
+
+### 4.1 Text Utilities
+```css
+.text-balance {
+  text-wrap: balance;
+}
+
+.font-jakarta {
+  font-family: var(--font-jakarta);
+}
+
+.text-pretty {
+  text-wrap: pretty;
+}
+
+.text-ellipsis-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.text-ellipsis-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.text-gradient {
+  background-clip: text;
+  text-transparent;
+  background-gradient-to-r;
+}
+
+.text-shadow {
+  text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.text-shadow-lg {
+  text-shadow: 0 4px 8px rgba(0,0,0,0.12);
+}
+```
+
+### 4.2 Motion Preferences
+```css
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+```
+
+### 4.3 Long-form Content (.prose)
+- Maksimum width: prose
+- Margin: auto
+- Warna teks: surface-foreground
+- Heading styles yang disesuaikan
+- Paragraph spacing
+- List styling
+- Blockquote styling
+- Code block styling
+- Image styling
+- Link styling dengan hover effects
+- Horizontal rule styling

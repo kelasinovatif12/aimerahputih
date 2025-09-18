@@ -1,0 +1,54 @@
+COLOR PALETTE BARU - TEMA NASIONALISME INDONESIA
+
+1. PRIMARY COLOR (Merah Indonesia)
+   Hex: #FF0027
+   Kegunaan:
+   - Warna utama brand
+   - Header dan navigation elements
+   - Call-to-action buttons
+   - Emphasis elements
+   Makna: Melambangkan keberanian dan semangat nasionalisme Indonesia
+
+2. SECONDARY COLOR (Putih)
+   Hex: #FFFFFF
+   Kegunaan:
+   - Background utama
+   - Text pada background gelap
+   - Card dan container elements
+   - Spacing dan separator
+   Makna: Melambangkan kesucian dan kebersihan jiwa bangsa
+
+3. ACCENT COLOR 1 (Orange)
+   Hex: #FF0007
+   Kegunaan:
+   - Highlight elements
+   - Secondary buttons
+   - Alert dan notification
+   - Decorative elements
+   Makna: Memberikan kehangatan dan energi dalam desain
+
+4. ACCENT COLOR 2 (Biru)
+   Hex: #0C6CE3
+   Kegunaan:
+   - Link dan interactive elements
+   - Progress indicators
+   - Information sections
+   - Secondary CTAs
+   Makna: Memberikan kesan profesional dan kepercayaan
+
+PENGGUNAAN WARNA:
+- Primary + Secondary: Kombinasi utama yang mencerminkan bendera Indonesia
+- Accent Colors: Digunakan secara strategis untuk memberikan variasi dan hierarchy
+- Contrast Ratio: Pastikan memenuhi standar accessibility WCAG
+
+GUIDELINES:
+1. Gunakan warna merah (#FF0027) sebagai dominan untuk brand identity
+2. Putih (#FFFFFF) sebagai background utama untuk keterbacaan yang baik
+3. Orange (#FF0007) untuk elemen yang perlu highlight
+4. Biru (#0C6CE3) untuk elemen interaktif dan informasi
+
+ACCESSIBILITY:
+- Text pada background putih: Gunakan warna gelap
+- Text pada background merah: Gunakan warna putih
+- Pastikan contrast ratio minimal 4.5:1 untuk text
+- Gunakan opacity untuk variasi tone jika diperlukan
